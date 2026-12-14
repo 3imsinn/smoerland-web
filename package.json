@@ -9,6 +9,7 @@
   },
   "scripts": {
     "build": "node scripts/build.js",
+    "bluenote": "node scripts/bluenote.js && node scripts/serve.js --bluenote",
     "serve": "node scripts/serve.js",
     "test": "node --test"
   },
