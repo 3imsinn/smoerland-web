@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "28b51d8b-9a65-4399-af75-8c4516f8a54c",
+  "kind": "website",
+  "name": "Smoerland Verlag",
+  "contentPath": "content",
+  "mediaPath": "assets",
+  "remote": "origin",
+  "branch": "main",
+  "previewUrl": "http://127.0.0.1:4175",
+  "nodes": [
+    {
+      "id": "6c29b64a-899b-4f4d-a979-976c5bfe1b61",
+      "type": "page",
+      "title": "Smoerland Verlag",
+      "file": "content/home.md",
+      "url": "/",
+      "parent": null
+    },
+    {
+      "id": "books",
+      "title": "Bücher",
+      "type": "part",
+      "parent": null
+    },
+    {
+      "id": "e386897b-b34e-40b8-a138-f2e49b16f94c",
+      "type": "page",
+      "title": "Das Geheimnis um Zelle 13",
+      "file": "content/books/das-geheimnis-um-zelle-13.md",
+      "url": "/books/das-geheimnis-um-zelle-13/",
+      "parent": "books"
+    },
+    {
+      "id": "f30e95dd-faae-4b14-a670-b8799603dd17",
+      "type": "page",
+      "title": "Der Mann, der verloren war",
+      "file": "content/books/der-mann-der-verloren-war.md",
+      "url": "/books/der-mann-der-verloren-war/",
+      "parent": "books"
+    },
+    {
+      "id": "35deae0d-139a-4750-9020-ca1017486948",
+      "type": "page",
+      "title": "Der scharlachrote Faden",
+      "file": "content/books/der-scharlachrote-faden.md",
+      "url": "/books/der-scharlachrote-faden/",
+      "parent": "books"
+    },
+    {
+      "id": "a77327ff-0b6e-4496-a61b-18c2fc8df25f",
+      "type": "page",
+      "title": "Datenschutz",
+      "file": "content/datenschutz.md",
+      "url": "/datenschutz/",
+      "parent": null
+    },
+    {
+      "id": "be221f07-031f-40c3-a216-4422b9cfeb4f",
+      "type": "page",
+      "title": "Impressum",
+      "file": "content/impressum.md",
+      "url": "/impressum/",
+      "parent": null
+    },
+    {
+      "id": "531717e6-3a8f-4faa-8a88-8b591350ecfb",
+      "type": "page",
+      "title": "Über Smoerland",
+      "file": "content/verlag.md",
+      "url": "/verlag/",
+      "parent": null
+    }
+  ]
+}
