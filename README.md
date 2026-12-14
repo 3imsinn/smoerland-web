@@ -137,3 +137,11 @@ The build stops with a contextual error for invalid YAML frontmatter, missing te
 ## Editorial placeholders
 
 The supplied one-page site contained no legal entity or privacy details. `content/impressum.md` and `content/datenschutz.md` therefore contain visible placeholders that must be replaced with approved legal copy before launch. No second-book cover was supplied; that book uses the designed cover fallback until an approved asset is added.
+
+## Mit Bluenote bearbeiten
+
+Den Repository-Ordner in Bluenote öffnen. Die Datei `bluenote.json` verbindet Seiten und Bücher direkt mit `content/` und die Mediathek mit `assets/`. Die Website erstellt ihre Menüs weiterhin aus `navigation` und `order`. Die Gruppe „Bücher“ dient der Orientierung im Editor. Neue Bücher wie oben unter `content/books/` anlegen und Cover über das Feld `cover` zuordnen.
+
+Für die Layoutvorschau mit Node 24 einmal `npm ci` ausführen. Vor dem Öffnen des Projekts `npm run bluenote` starten und das Terminal offen lassen. Der Befehl aktualisiert das Verzeichnis der Seiten, behält bestehende IDs bei und startet die Vorschau auf http://127.0.0.1:4175. Jeder Seitenabruf baut die Website neu. Bei extern hinzugefügten Seiten den Dienst neu starten und das Projekt erneut öffnen. Bei umbenannten oder entfernten Dateien zuerst den zugehörigen Eintrag in `bluenote.json` anpassen.
+
+Speichern arbeitet lokal. Das Publikationsziel ist `origin/main` und löst den Pages-Workflow aus. Erst nach Integration des Branches publizieren.
